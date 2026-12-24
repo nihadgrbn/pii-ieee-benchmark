@@ -1,0 +1,39 @@
+{
+  "reference": {
+    "rows": 500000,
+    "unique_customers": 49999,
+    "top5_revenue": [
+      12007.74,
+      11660.37,
+      11531.02,
+      11096.6,
+      11018.96
+    ]
+  },
+  "methods": {
+    "Redaction / Masking": {
+      "elapsed_sec": 0.124,
+      "throughput_rows_per_sec": 4016861.2,
+      "peak_ram_mb": 262.9,
+      "unique_customers_after": 1,
+      "cardinality_preservation": 0.0,
+      "top5_revenue_exact_match": false
+    },
+    "HMAC-SHA256 Pseudonymization": {
+      "elapsed_sec": 6.72,
+      "throughput_rows_per_sec": 74402.0,
+      "peak_ram_mb": 384.8,
+      "unique_customers_after": 49999,
+      "cardinality_preservation": 1.0,
+      "top5_revenue_exact_match": true
+    },
+    "Synthetic Surrogate (Faker)": {
+      "elapsed_sec": 2.987,
+      "throughput_rows_per_sec": 167367.2,
+      "peak_ram_mb": 379.6,
+      "unique_customers_after": 500000,
+      "cardinality_preservation": 10.0002,
+      "top5_revenue_exact_match": false
+    }
+  }
+}
