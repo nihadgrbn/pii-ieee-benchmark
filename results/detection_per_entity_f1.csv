@@ -1,0 +1,5 @@
+Method,PERSON,EMAIL_ADDRESS,PHONE_NUMBER,AZ_FIN,CREDIT_CARD
+Pure Regex,0.0,1.0,1.0,1.0,1.0
+spaCy NER,0.7172,0.0,0.0,0.0,0.0
+Presidio (Default),0.7172,1.0,0.9762,0.0,1.0
+Presidio + Custom AZ,0.7172,1.0,0.9821,0.9604,1.0
