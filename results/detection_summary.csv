@@ -1,0 +1,5 @@
+Method,Precision,Recall,F1_Overall,F1_Clean,F1_Noisy,Throughput_rec_s,Time_s,Peak_RAM_MB
+Pure Regex,1.0,0.7774,0.8748,0.8746,0.875,67967.5,0.06,132.7
+spaCy NER,0.7487,0.1532,0.2544,0.3494,0.1576,549.6,7.28,763.5
+Presidio (Default),0.9222,0.7054,0.7993,0.8597,0.7384,145.5,27.49,1375.8
+Presidio + Custom AZ,0.9228,0.9306,0.9267,0.9771,0.8755,157.0,25.48,1378.5
