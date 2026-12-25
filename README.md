@@ -14,7 +14,7 @@ Reproducible empirical benchmark (`N = 5` repeated runs with warm-up, `gc.collec
 ```text
 pii-ieee-benchmark/
 ├── scripts/
-│   ├── generate_data.py            # Seeded (SEED=42) synthetic dataset generator
+│   ├── generate_data.py            # Seeded (SEED=42) synthetic dataset generator (10K texts, 2M rows)
 │   ├── benchmark_detection.py      # 5-run benchmark: Pure Regex, spaCy NER, Presidio, Presidio + Custom AZ
 │   ├── benchmark_anonymization.py  # 5-run benchmark: Masking, HMAC-SHA256, Faker + GROUP BY utility test
 │   └── generate_figures.py         # 300 DPI grayscale-safe IEEE matplotlib figures with ±SD error bars
@@ -25,26 +25,26 @@ pii-ieee-benchmark/
 
 ## Key Benchmark Results (`N = 5` Runs)
 
-### 1. PII Detection (4,000 texts | 17,970 ground-truth PII entities)
+### 1. PII Detection (10,000 texts | 45,007 ground-truth PII entities)
 
-| Method | Precision | Recall | F1 (Overall) | F1 (Clean) | F1 (Noisy/AZ) | Mean Time ± SD (s) | 95% CI (s) | Throughput (rec/s) | Peak RAM (MB) |
+| Method | Precision | Recall | F1 (Overall) | F1 (Clean) | F1 (Noisy/AZ) | Mean Time ± SD (s) | 95% CI Half-Width (s) | Throughput (rec/s) | Peak RAM (MB) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Pure Regex | **1.0000** | 0.7774 | 0.8748 | 0.8746 | 0.8750 | **0.062 ± 0.002** | ±0.003 | **64,299.0** | **133.7** |
-| spaCy NER (`en_core_web_lg`)* | 0.7487 | 0.1532 | 0.2544 | 0.3494 | 0.1576 | 7.578 ± 0.308 | ±0.382 | 528.6 | 771.5 |
-| Presidio (Default) | 0.9222 | 0.7054 | 0.7993 | 0.8597 | 0.7384 | 32.523 ± 2.851 | ±3.539 | 123.8 | 783.2 |
-| **Presidio + Custom AZ** | 0.9228 | **0.9306** | **0.9267** | **0.9771** | **0.8755** | 28.994 ± 3.288 | ±4.082 | 139.2 | 785.5 |
+| Pure Regex | **1.0000** | 0.7778 | 0.8750 | 0.8748 | 0.8752 | **0.145 ± 0.009** | ±0.011 | **69,291.6** | **151.5** |
+| spaCy NER (`en_core_web_lg`)* | 0.7360 | 0.1523 | 0.2524 | 0.3477 | 0.1560 | 20.335 ± 2.288 | ±2.840 | 497.0 | 792.5 |
+| Presidio (Default) | 0.9187 | 0.7058 | 0.7983 | 0.8600 | 0.7362 | 72.577 ± 3.613 | ±4.485 | 138.1 | 683.9 |
+| **Presidio + Custom AZ** | 0.9200 | **0.9301** | **0.9250** | **0.9764** | **0.8731** | 66.133 ± 5.700 | ±7.076 | 152.1 | 797.1 |
 
-*\*`spaCy NER` targets only the `PERSON` entity class; overall Recall is evaluated across all 5 PII classes (17,970 entities).*
+*\*`spaCy NER` targets only the `PERSON` entity class; overall Recall is evaluated across all 5 PII classes (45,007 entities).*
 
-### 2. De-identification & Analytical Utility (500,000 rows | 2.5M field operations)
+### 2. De-identification & Analytical Utility (2,000,000 rows | 10M field operations)
 
-| Method | Mean Time ± SD (s) | 95% CI (s) | Throughput (rows/s) | Peak RAM (MB) | Unique Customers (Orig: 49,999) | Top-5 `GROUP BY` Match |
+| Method | Mean Time ± SD (s) | 95% CI Half-Width (s) | Throughput (rows/s) | Peak RAM (MB) | Unique Customers (Orig: 199,991) | Top-5 `GROUP BY` Match |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| Redaction / Masking | **0.123 ± 0.008** | ±0.010 | **4,084,014** | **264.7** | 1 | No |
-| **HMAC-SHA256 Pseudonymization*** | 9.304 ± 1.378 | ±1.711 | 54,866 | 384.2 | **49,999** | **Yes** |
-| Synthetic Surrogate (Faker) | 3.349 ± 0.369 | ±0.458 | 150,699 | 380.2 | 500,000 | No |
+| Redaction / Masking | **0.491 ± 0.047** | ±0.059 | **4,104,634** | **897.3** | 1 | No |
+| **HMAC-SHA256 Pseudonymization*** | 27.108 ± 1.654 | ±2.053 | 73,982 | 1,385.0 | **199,991** | **Yes** |
+| Synthetic Surrogate (Faker) | 11.610 ± 0.088 | ±0.110 | 172,278 | 1,374.3 | 2,000,000 | No |
 
-*\*Uses 64-bit truncated tokens (`[0:16]` hex) for this 500k-row benchmark; 128-bit or full 256-bit HMAC tokens are recommended for larger production datasets.*
+*\*Uses 64-bit truncated tokens (`[0:16]` hex) for this benchmark; 128-bit or full 256-bit HMAC tokens are recommended for larger production datasets.*
 
 ## Figures
 

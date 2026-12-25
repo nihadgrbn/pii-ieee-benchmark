@@ -59,7 +59,7 @@ def plot_fig1_detection_f1(det: dict) -> None:
             )
 
     ax.set_ylabel("F1-Score")
-    ax.set_title("PII Aşkarlama Metodlarının F1-Score Müqayisəsi (4,000 mətn)")
+    ax.set_title("PII Aşkarlama Metodlarının F1-Score Müqayisəsi (10,000 mətn)")
     ax.set_xticks(x)
     ax.set_xticklabels(short_labels)
     ax.set_ylim(0, 1.16)
@@ -134,7 +134,8 @@ def plot_fig3_anonymization(anon: dict) -> None:
         ax1.annotate(lbl, xy=(bar.get_x() + bar.get_width() / 2, t + sd),
                      xytext=(0, 4), textcoords="offset points", ha="center", va="bottom", fontsize=8.5, fontweight="bold")
     ax1.set_ylabel("Orta İcra Müddəti ± SD (saniyə)")
-    ax1.set_title("(a) 500,000 sətir üzrə icra vaxtı (N=5)")
+    rows_cnt = anon["reference"].get("rows", 2_000_000)
+    ax1.set_title(f"(a) {rows_cnt:,} sətir üzrə icra vaxtı (N=5)")
     ax1.set_ylim(0, max(t + s for t, s in zip(times, stds)) * 1.22)
     ax1.spines["top"].set_visible(False)
     ax1.spines["right"].set_visible(False)
@@ -150,7 +151,7 @@ def plot_fig3_anonymization(anon: dict) -> None:
     ax2.set_yscale("log")
     ax2.set_ylabel("Unikal Müştəri Sayı (loq. şkala)")
     ax2.set_title("(b) Analitik yararlılıq (GROUP BY)")
-    ax2.set_ylim(0.5, 3_000_000)
+    ax2.set_ylim(0.5, max(uniques) * 8)
     ax2.legend(loc="upper left", frameon=True)
     ax2.spines["top"].set_visible(False)
     ax2.spines["right"].set_visible(False)
