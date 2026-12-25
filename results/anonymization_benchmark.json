@@ -1,4 +1,5 @@
 {
+  "n_runs": 5,
   "reference": {
     "rows": 500000,
     "unique_customers": 49999,
@@ -12,25 +13,133 @@
   },
   "methods": {
     "Redaction / Masking": {
-      "elapsed_sec": 0.124,
-      "throughput_rows_per_sec": 4016861.2,
-      "peak_ram_mb": 262.9,
+      "elapsed_sec": 0.123,
+      "elapsed_sec_stats": {
+        "mean": 0.123,
+        "std": 0.008,
+        "ci95": 0.01,
+        "runs": [
+          0.137,
+          0.117,
+          0.117,
+          0.122,
+          0.122
+        ]
+      },
+      "throughput_rows_per_sec": 4084014.4,
+      "throughput_stats": {
+        "mean": 4084014.4,
+        "std": 259079.4,
+        "ci95": 321637.9,
+        "runs": [
+          3648229.0,
+          4274161.8,
+          4287418.2,
+          4096228.6,
+          4114034.5
+        ]
+      },
+      "peak_ram_mb": 264.7,
+      "peak_ram_stats": {
+        "mean": 264.7,
+        "std": 0.6,
+        "ci95": 0.7,
+        "runs": [
+          263.9,
+          264.1,
+          265.1,
+          265.1,
+          265.1
+        ]
+      },
       "unique_customers_after": 1,
       "cardinality_preservation": 0.0,
       "top5_revenue_exact_match": false
     },
     "HMAC-SHA256 Pseudonymization": {
-      "elapsed_sec": 6.72,
-      "throughput_rows_per_sec": 74402.0,
-      "peak_ram_mb": 384.8,
+      "elapsed_sec": 9.304,
+      "elapsed_sec_stats": {
+        "mean": 9.304,
+        "std": 1.378,
+        "ci95": 1.711,
+        "runs": [
+          7.021,
+          9.205,
+          10.557,
+          9.575,
+          10.16
+        ]
+      },
+      "throughput_rows_per_sec": 54865.8,
+      "throughput_stats": {
+        "mean": 54865.8,
+        "std": 9524.5,
+        "ci95": 11824.3,
+        "runs": [
+          71215.2,
+          54318.4,
+          47363.2,
+          52221.6,
+          49210.6
+        ]
+      },
+      "peak_ram_mb": 384.2,
+      "peak_ram_stats": {
+        "mean": 384.2,
+        "std": 0.3,
+        "ci95": 0.3,
+        "runs": [
+          384.7,
+          384.1,
+          384.1,
+          384.1,
+          384.1
+        ]
+      },
       "unique_customers_after": 49999,
       "cardinality_preservation": 1.0,
       "top5_revenue_exact_match": true
     },
     "Synthetic Surrogate (Faker)": {
-      "elapsed_sec": 2.987,
-      "throughput_rows_per_sec": 167367.2,
-      "peak_ram_mb": 379.6,
+      "elapsed_sec": 3.349,
+      "elapsed_sec_stats": {
+        "mean": 3.349,
+        "std": 0.369,
+        "ci95": 0.458,
+        "runs": [
+          3.838,
+          3.65,
+          3.075,
+          3.04,
+          3.142
+        ]
+      },
+      "throughput_rows_per_sec": 150698.9,
+      "throughput_stats": {
+        "mean": 150698.9,
+        "std": 15879.0,
+        "ci95": 19713.2,
+        "runs": [
+          130264.9,
+          136996.3,
+          162601.9,
+          164500.1,
+          159131.4
+        ]
+      },
+      "peak_ram_mb": 380.2,
+      "peak_ram_stats": {
+        "mean": 380.2,
+        "std": 0.1,
+        "ci95": 0.1,
+        "runs": [
+          380.2,
+          380.1,
+          380.1,
+          380.2,
+          380.2
+        ]
+      },
       "unique_customers_after": 500000,
       "cardinality_preservation": 10.0002,
       "top5_revenue_exact_match": false

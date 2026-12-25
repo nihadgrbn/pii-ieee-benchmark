@@ -1,297 +1,440 @@
 {
-  "Pure Regex": {
-    "elapsed_sec": 0.059,
-    "throughput_rec_per_sec": 67967.45,
-    "latency_ms_per_rec": 0.015,
-    "peak_ram_mb": 132.7,
-    "overall": {
-      "tp": 13970,
-      "fp": 0,
-      "fn": 4000,
-      "precision": 1.0,
-      "recall": 0.7774,
-      "f1": 0.8748
-    },
-    "by_split": {
-      "clean": {
-        "tp": 6972,
-        "fp": 0,
-        "fn": 2000,
-        "precision": 1.0,
-        "recall": 0.7771,
-        "f1": 0.8746
+  "n_runs": 5,
+  "methods": {
+    "Pure Regex": {
+      "elapsed_sec": 0.062,
+      "elapsed_sec_stats": {
+        "mean": 0.062,
+        "std": 0.002,
+        "ci95": 0.003,
+        "runs": [
+          0.061,
+          0.063,
+          0.066,
+          0.061,
+          0.061
+        ]
       },
-      "noisy": {
-        "tp": 6998,
-        "fp": 0,
-        "fn": 2000,
-        "precision": 1.0,
-        "recall": 0.7777,
-        "f1": 0.875
-      }
-    },
-    "by_entity": {
-      "PERSON": {
-        "tp": 0,
+      "throughput_rec_per_sec": 64299.0,
+      "throughput_stats": {
+        "mean": 64299.0,
+        "std": 2291.4,
+        "ci95": 2844.6,
+        "runs": [
+          65379.7,
+          63865.7,
+          60478.8,
+          65790.9,
+          65980.0
+        ]
+      },
+      "peak_ram_mb": 133.7,
+      "peak_ram_stats": {
+        "mean": 133.7,
+        "std": 0.5,
+        "ci95": 0.6,
+        "runs": [
+          132.8,
+          133.9,
+          133.9,
+          133.9,
+          133.9
+        ]
+      },
+      "overall": {
+        "tp": 13970,
         "fp": 0,
         "fn": 4000,
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0
-      },
-      "EMAIL_ADDRESS": {
-        "tp": 4000,
-        "fp": 0,
-        "fn": 0,
         "precision": 1.0,
-        "recall": 1.0,
-        "f1": 1.0
+        "recall": 0.7774,
+        "f1": 0.8748
       },
-      "PHONE_NUMBER": {
-        "tp": 4000,
-        "fp": 0,
-        "fn": 0,
-        "precision": 1.0,
-        "recall": 1.0,
-        "f1": 1.0
+      "by_split": {
+        "clean": {
+          "tp": 6972,
+          "fp": 0,
+          "fn": 2000,
+          "precision": 1.0,
+          "recall": 0.7771,
+          "f1": 0.8746
+        },
+        "noisy": {
+          "tp": 6998,
+          "fp": 0,
+          "fn": 2000,
+          "precision": 1.0,
+          "recall": 0.7777,
+          "f1": 0.875
+        }
       },
-      "AZ_FIN": {
-        "tp": 4000,
-        "fp": 0,
-        "fn": 0,
-        "precision": 1.0,
-        "recall": 1.0,
-        "f1": 1.0
-      },
-      "CREDIT_CARD": {
-        "tp": 1970,
-        "fp": 0,
-        "fn": 0,
-        "precision": 1.0,
-        "recall": 1.0,
-        "f1": 1.0
-      }
-    }
-  },
-  "spaCy NER": {
-    "elapsed_sec": 7.278,
-    "throughput_rec_per_sec": 549.64,
-    "latency_ms_per_rec": 1.819,
-    "peak_ram_mb": 763.5,
-    "overall": {
-      "tp": 2753,
-      "fp": 924,
-      "fn": 15217,
-      "precision": 0.7487,
-      "recall": 0.1532,
-      "f1": 0.2544
-    },
-    "by_split": {
-      "clean": {
-        "tp": 1908,
-        "fp": 41,
-        "fn": 7064,
-        "precision": 0.979,
-        "recall": 0.2127,
-        "f1": 0.3494
-      },
-      "noisy": {
-        "tp": 845,
-        "fp": 883,
-        "fn": 8153,
-        "precision": 0.489,
-        "recall": 0.0939,
-        "f1": 0.1576
+      "by_entity": {
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4000,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "EMAIL_ADDRESS": {
+          "tp": 4000,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "PHONE_NUMBER": {
+          "tp": 4000,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "AZ_FIN": {
+          "tp": 4000,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "CREDIT_CARD": {
+          "tp": 1970,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
       }
     },
-    "by_entity": {
-      "PERSON": {
+    "spaCy NER": {
+      "elapsed_sec": 7.578,
+      "elapsed_sec_stats": {
+        "mean": 7.578,
+        "std": 0.308,
+        "ci95": 0.382,
+        "runs": [
+          8.048,
+          7.293,
+          7.335,
+          7.697,
+          7.515
+        ]
+      },
+      "throughput_rec_per_sec": 528.6,
+      "throughput_stats": {
+        "mean": 528.6,
+        "std": 21.0,
+        "ci95": 26.1,
+        "runs": [
+          497.0,
+          548.5,
+          545.3,
+          519.7,
+          532.3
+        ]
+      },
+      "peak_ram_mb": 771.5,
+      "peak_ram_stats": {
+        "mean": 771.5,
+        "std": 3.1,
+        "ci95": 3.9,
+        "runs": [
+          768.2,
+          768.2,
+          773.2,
+          773.2,
+          774.9
+        ]
+      },
+      "overall": {
         "tp": 2753,
         "fp": 924,
-        "fn": 1247,
+        "fn": 15217,
         "precision": 0.7487,
-        "recall": 0.6883,
-        "f1": 0.7172
+        "recall": 0.1532,
+        "f1": 0.2544
       },
-      "EMAIL_ADDRESS": {
-        "tp": 0,
-        "fp": 0,
-        "fn": 4000,
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0
+      "by_split": {
+        "clean": {
+          "tp": 1908,
+          "fp": 41,
+          "fn": 7064,
+          "precision": 0.979,
+          "recall": 0.2127,
+          "f1": 0.3494
+        },
+        "noisy": {
+          "tp": 845,
+          "fp": 883,
+          "fn": 8153,
+          "precision": 0.489,
+          "recall": 0.0939,
+          "f1": 0.1576
+        }
       },
-      "PHONE_NUMBER": {
-        "tp": 0,
-        "fp": 0,
-        "fn": 4000,
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0
-      },
-      "AZ_FIN": {
-        "tp": 0,
-        "fp": 0,
-        "fn": 4000,
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0
-      },
-      "CREDIT_CARD": {
-        "tp": 0,
-        "fp": 0,
-        "fn": 1970,
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0
-      }
-    }
-  },
-  "Presidio (Default)": {
-    "elapsed_sec": 27.493,
-    "throughput_rec_per_sec": 145.49,
-    "latency_ms_per_rec": 6.873,
-    "peak_ram_mb": 1375.8,
-    "overall": {
-      "tp": 12676,
-      "fp": 1070,
-      "fn": 5294,
-      "precision": 0.9222,
-      "recall": 0.7054,
-      "f1": 0.7993
-    },
-    "by_split": {
-      "clean": {
-        "tp": 6849,
-        "fp": 112,
-        "fn": 2123,
-        "precision": 0.9839,
-        "recall": 0.7634,
-        "f1": 0.8597
-      },
-      "noisy": {
-        "tp": 5827,
-        "fp": 958,
-        "fn": 3171,
-        "precision": 0.8588,
-        "recall": 0.6476,
-        "f1": 0.7384
+      "by_entity": {
+        "PERSON": {
+          "tp": 2753,
+          "fp": 924,
+          "fn": 1247,
+          "precision": 0.7487,
+          "recall": 0.6883,
+          "f1": 0.7172
+        },
+        "EMAIL_ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4000,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "PHONE_NUMBER": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4000,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "AZ_FIN": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4000,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "CREDIT_CARD": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1970,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
       }
     },
-    "by_entity": {
-      "PERSON": {
-        "tp": 2753,
-        "fp": 924,
+    "Presidio (Default)": {
+      "elapsed_sec": 32.523,
+      "elapsed_sec_stats": {
+        "mean": 32.523,
+        "std": 2.851,
+        "ci95": 3.539,
+        "runs": [
+          32.507,
+          34.605,
+          35.942,
+          30.631,
+          28.93
+        ]
+      },
+      "throughput_rec_per_sec": 123.8,
+      "throughput_stats": {
+        "mean": 123.8,
+        "std": 11.0,
+        "ci95": 13.6,
+        "runs": [
+          123.0,
+          115.6,
+          111.3,
+          130.6,
+          138.3
+        ]
+      },
+      "peak_ram_mb": 783.2,
+      "peak_ram_stats": {
+        "mean": 783.2,
+        "std": 0.0,
+        "ci95": 0.0,
+        "runs": [
+          783.1,
+          783.2,
+          783.2,
+          783.2,
+          783.2
+        ]
+      },
+      "overall": {
+        "tp": 12676,
+        "fp": 1070,
+        "fn": 5294,
+        "precision": 0.9222,
+        "recall": 0.7054,
+        "f1": 0.7993
+      },
+      "by_split": {
+        "clean": {
+          "tp": 6849,
+          "fp": 112,
+          "fn": 2123,
+          "precision": 0.9839,
+          "recall": 0.7634,
+          "f1": 0.8597
+        },
+        "noisy": {
+          "tp": 5827,
+          "fp": 958,
+          "fn": 3171,
+          "precision": 0.8588,
+          "recall": 0.6476,
+          "f1": 0.7384
+        }
+      },
+      "by_entity": {
+        "PERSON": {
+          "tp": 2753,
+          "fp": 924,
+          "fn": 1247,
+          "precision": 0.7487,
+          "recall": 0.6883,
+          "f1": 0.7172
+        },
+        "EMAIL_ADDRESS": {
+          "tp": 4000,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "PHONE_NUMBER": {
+          "tp": 3953,
+          "fp": 146,
+          "fn": 47,
+          "precision": 0.9644,
+          "recall": 0.9882,
+          "f1": 0.9762
+        },
+        "AZ_FIN": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4000,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "CREDIT_CARD": {
+          "tp": 1970,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      }
+    },
+    "Presidio + Custom AZ": {
+      "elapsed_sec": 28.994,
+      "elapsed_sec_stats": {
+        "mean": 28.994,
+        "std": 3.288,
+        "ci95": 4.082,
+        "runs": [
+          34.872,
+          27.71,
+          27.42,
+          27.487,
+          27.479
+        ]
+      },
+      "throughput_rec_per_sec": 139.2,
+      "throughput_stats": {
+        "mean": 139.2,
+        "std": 13.7,
+        "ci95": 17.0,
+        "runs": [
+          114.7,
+          144.4,
+          145.9,
+          145.5,
+          145.6
+        ]
+      },
+      "peak_ram_mb": 785.5,
+      "peak_ram_stats": {
+        "mean": 785.5,
+        "std": 0.2,
+        "ci95": 0.3,
+        "runs": [
+          786.0,
+          785.3,
+          785.5,
+          785.5,
+          785.5
+        ]
+      },
+      "overall": {
+        "tp": 16723,
+        "fp": 1400,
         "fn": 1247,
-        "precision": 0.7487,
-        "recall": 0.6883,
-        "f1": 0.7172
+        "precision": 0.9228,
+        "recall": 0.9306,
+        "f1": 0.9267
       },
-      "EMAIL_ADDRESS": {
-        "tp": 4000,
-        "fp": 0,
-        "fn": 0,
-        "precision": 1.0,
-        "recall": 1.0,
-        "f1": 1.0
+      "by_split": {
+        "clean": {
+          "tp": 8880,
+          "fp": 324,
+          "fn": 92,
+          "precision": 0.9648,
+          "recall": 0.9897,
+          "f1": 0.9771
+        },
+        "noisy": {
+          "tp": 7843,
+          "fp": 1076,
+          "fn": 1155,
+          "precision": 0.8794,
+          "recall": 0.8716,
+          "f1": 0.8755
+        }
       },
-      "PHONE_NUMBER": {
-        "tp": 3953,
-        "fp": 146,
-        "fn": 47,
-        "precision": 0.9644,
-        "recall": 0.9882,
-        "f1": 0.9762
-      },
-      "AZ_FIN": {
-        "tp": 0,
-        "fp": 0,
-        "fn": 4000,
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0
-      },
-      "CREDIT_CARD": {
-        "tp": 1970,
-        "fp": 0,
-        "fn": 0,
-        "precision": 1.0,
-        "recall": 1.0,
-        "f1": 1.0
-      }
-    }
-  },
-  "Presidio + Custom AZ": {
-    "elapsed_sec": 25.48,
-    "throughput_rec_per_sec": 156.99,
-    "latency_ms_per_rec": 6.37,
-    "peak_ram_mb": 1378.5,
-    "overall": {
-      "tp": 16723,
-      "fp": 1400,
-      "fn": 1247,
-      "precision": 0.9228,
-      "recall": 0.9306,
-      "f1": 0.9267
-    },
-    "by_split": {
-      "clean": {
-        "tp": 8880,
-        "fp": 324,
-        "fn": 92,
-        "precision": 0.9648,
-        "recall": 0.9897,
-        "f1": 0.9771
-      },
-      "noisy": {
-        "tp": 7843,
-        "fp": 1076,
-        "fn": 1155,
-        "precision": 0.8794,
-        "recall": 0.8716,
-        "f1": 0.8755
-      }
-    },
-    "by_entity": {
-      "PERSON": {
-        "tp": 2753,
-        "fp": 924,
-        "fn": 1247,
-        "precision": 0.7487,
-        "recall": 0.6883,
-        "f1": 0.7172
-      },
-      "EMAIL_ADDRESS": {
-        "tp": 4000,
-        "fp": 0,
-        "fn": 0,
-        "precision": 1.0,
-        "recall": 1.0,
-        "f1": 1.0
-      },
-      "PHONE_NUMBER": {
-        "tp": 4000,
-        "fp": 146,
-        "fn": 0,
-        "precision": 0.9648,
-        "recall": 1.0,
-        "f1": 0.9821
-      },
-      "AZ_FIN": {
-        "tp": 4000,
-        "fp": 330,
-        "fn": 0,
-        "precision": 0.9238,
-        "recall": 1.0,
-        "f1": 0.9604
-      },
-      "CREDIT_CARD": {
-        "tp": 1970,
-        "fp": 0,
-        "fn": 0,
-        "precision": 1.0,
-        "recall": 1.0,
-        "f1": 1.0
+      "by_entity": {
+        "PERSON": {
+          "tp": 2753,
+          "fp": 924,
+          "fn": 1247,
+          "precision": 0.7487,
+          "recall": 0.6883,
+          "f1": 0.7172
+        },
+        "EMAIL_ADDRESS": {
+          "tp": 4000,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "PHONE_NUMBER": {
+          "tp": 4000,
+          "fp": 146,
+          "fn": 0,
+          "precision": 0.9648,
+          "recall": 1.0,
+          "f1": 0.9821
+        },
+        "AZ_FIN": {
+          "tp": 4000,
+          "fp": 330,
+          "fn": 0,
+          "precision": 0.9238,
+          "recall": 1.0,
+          "f1": 0.9604
+        },
+        "CREDIT_CARD": {
+          "tp": 1970,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
       }
     }
   }
