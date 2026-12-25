@@ -1,55 +1,55 @@
 {
   "n_runs": 5,
   "reference": {
-    "rows": 500000,
-    "unique_customers": 49999,
+    "rows": 2000000,
+    "unique_customers": 199991,
     "top5_revenue": [
-      12007.74,
-      11660.37,
-      11531.02,
-      11096.6,
-      11018.96
+      13162.51,
+      12652.75,
+      12338.41,
+      12323.2,
+      12275.51
     ]
   },
   "methods": {
     "Redaction / Masking": {
-      "elapsed_sec": 0.123,
+      "elapsed_sec": 0.491,
       "elapsed_sec_stats": {
-        "mean": 0.123,
-        "std": 0.008,
-        "ci95": 0.01,
+        "mean": 0.491,
+        "std": 0.047,
+        "ci95": 0.059,
         "runs": [
-          0.137,
-          0.117,
-          0.117,
-          0.122,
-          0.122
+          0.476,
+          0.499,
+          0.453,
+          0.456,
+          0.569
         ]
       },
-      "throughput_rows_per_sec": 4084014.4,
+      "throughput_rows_per_sec": 4104634.0,
       "throughput_stats": {
-        "mean": 4084014.4,
-        "std": 259079.4,
-        "ci95": 321637.9,
+        "mean": 4104634.0,
+        "std": 365800.5,
+        "ci95": 454128.5,
         "runs": [
-          3648229.0,
-          4274161.8,
-          4287418.2,
-          4096228.6,
-          4114034.5
+          4202691.6,
+          4008160.6,
+          4412720.9,
+          4381916.4,
+          3517680.3
         ]
       },
-      "peak_ram_mb": 264.7,
+      "peak_ram_mb": 897.3,
       "peak_ram_stats": {
-        "mean": 264.7,
+        "mean": 897.3,
         "std": 0.6,
         "ci95": 0.7,
         "runs": [
-          263.9,
-          264.1,
-          265.1,
-          265.1,
-          265.1
+          896.6,
+          896.7,
+          897.7,
+          897.7,
+          897.7
         ]
       },
       "unique_customers_after": 1,
@@ -57,91 +57,91 @@
       "top5_revenue_exact_match": false
     },
     "HMAC-SHA256 Pseudonymization": {
-      "elapsed_sec": 9.304,
+      "elapsed_sec": 27.108,
       "elapsed_sec_stats": {
-        "mean": 9.304,
-        "std": 1.378,
-        "ci95": 1.711,
+        "mean": 27.108,
+        "std": 1.654,
+        "ci95": 2.053,
         "runs": [
-          7.021,
-          9.205,
-          10.557,
-          9.575,
-          10.16
+          26.152,
+          26.325,
+          30.055,
+          26.539,
+          26.471
         ]
       },
-      "throughput_rows_per_sec": 54865.8,
+      "throughput_rows_per_sec": 73981.9,
       "throughput_stats": {
-        "mean": 54865.8,
-        "std": 9524.5,
-        "ci95": 11824.3,
+        "mean": 73981.9,
+        "std": 4179.6,
+        "ci95": 5188.8,
         "runs": [
-          71215.2,
-          54318.4,
-          47363.2,
-          52221.6,
-          49210.6
+          76477.1,
+          75972.2,
+          66544.7,
+          75360.4,
+          75555.2
         ]
       },
-      "peak_ram_mb": 384.2,
+      "peak_ram_mb": 1385.0,
       "peak_ram_stats": {
-        "mean": 384.2,
-        "std": 0.3,
-        "ci95": 0.3,
+        "mean": 1385.0,
+        "std": 0.0,
+        "ci95": 0.0,
         "runs": [
-          384.7,
-          384.1,
-          384.1,
-          384.1,
-          384.1
+          1385.1,
+          1385.0,
+          1385.0,
+          1385.0,
+          1385.0
         ]
       },
-      "unique_customers_after": 49999,
+      "unique_customers_after": 199991,
       "cardinality_preservation": 1.0,
       "top5_revenue_exact_match": true
     },
     "Synthetic Surrogate (Faker)": {
-      "elapsed_sec": 3.349,
+      "elapsed_sec": 11.61,
       "elapsed_sec_stats": {
-        "mean": 3.349,
-        "std": 0.369,
-        "ci95": 0.458,
+        "mean": 11.61,
+        "std": 0.088,
+        "ci95": 0.11,
         "runs": [
-          3.838,
-          3.65,
-          3.075,
-          3.04,
-          3.142
+          11.629,
+          11.755,
+          11.552,
+          11.537,
+          11.576
         ]
       },
-      "throughput_rows_per_sec": 150698.9,
+      "throughput_rows_per_sec": 172278.0,
       "throughput_stats": {
-        "mean": 150698.9,
-        "std": 15879.0,
-        "ci95": 19713.2,
+        "mean": 172278.0,
+        "std": 1303.4,
+        "ci95": 1618.1,
         "runs": [
-          130264.9,
-          136996.3,
-          162601.9,
-          164500.1,
-          159131.4
+          171985.1,
+          170140.3,
+          173128.4,
+          173357.9,
+          172778.2
         ]
       },
-      "peak_ram_mb": 380.2,
+      "peak_ram_mb": 1374.3,
       "peak_ram_stats": {
-        "mean": 380.2,
-        "std": 0.1,
-        "ci95": 0.1,
+        "mean": 1374.3,
+        "std": 0.4,
+        "ci95": 0.5,
         "runs": [
-          380.2,
-          380.1,
-          380.1,
-          380.2,
-          380.2
+          1373.6,
+          1374.4,
+          1374.4,
+          1374.4,
+          1374.4
         ]
       },
-      "unique_customers_after": 500000,
-      "cardinality_preservation": 10.0002,
+      "unique_customers_after": 2000000,
+      "cardinality_preservation": 10.0005,
       "top5_revenue_exact_match": false
     }
   }

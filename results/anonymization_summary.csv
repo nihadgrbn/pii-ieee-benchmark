@@ -1,4 +1,4 @@
 Method,Time_Mean_s,Time_SD_s,Time_CI95_s,Throughput_Mean_rows_s,Peak_RAM_Mean_MB,Unique_After,Top5_Match
-Redaction / Masking,0.123,0.008,0.01,4084014.4,264.7,1,False
-HMAC-SHA256 Pseudonymization,9.304,1.378,1.711,54865.8,384.2,49999,True
-Synthetic Surrogate (Faker),3.349,0.369,0.458,150698.9,380.2,500000,False
+Redaction / Masking,0.491,0.047,0.059,4104634.0,897.3,1,False
+HMAC-SHA256 Pseudonymization,27.108,1.654,2.053,73981.9,1385.0,199991,True
+Synthetic Surrogate (Faker),11.61,0.088,0.11,172278.0,1374.3,2000000,False

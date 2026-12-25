@@ -7,10 +7,10 @@ from pathlib import Path
 from faker import Faker
 
 SEED = 42
-N_CLEAN_TEXTS = 2000        # Təmiz sərbəst mətn sayı
-N_NOISY_TEXTS = 2000        # Çirkli / AZ-mixed mətn sayı
-N_CUSTOMERS = 50_000        # Unikal müştəri sayı
-N_STRUCTURED_ROWS = 500_000 # Cədvəl sətir sayı (~60 MB)
+N_CLEAN_TEXTS = 5000          # əvvəl 2000 idi
+N_NOISY_TEXTS = 5000          # əvvəl 2000 idi
+N_CUSTOMERS = 200_000         # əvvəl 50_000 idi
+N_STRUCTURED_ROWS = 2_000_000 # əvvəl 500_000 idi
 
 random.seed(SEED)
 fake = Faker("en_US")
